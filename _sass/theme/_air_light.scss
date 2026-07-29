@@ -1,32 +1,33 @@
 /* ==========================================================================
-    AIR THEME - LIGHT VERSION
-    ========================================================================== */
+   AIR THEME - LIGHT BLUE VERSION
+   Custom theme for Ait Hamoudi Zakaria's academic page
+   ========================================================================== */
 
 /* Color codes used for the theme */
-$primary-color              : #0092ca;
+$primary-color              : #1a6faf;
 $dark-primary-color         : mix(#000, $primary-color, 40%);
 $darker-primary-color       : mix(#000, $primary-color, 60%);
-$light-primary-color        : mix(#000, $primary-color, 50%);
+$light-primary-color        : mix(#fff, $primary-color, 50%);
 
-$background                 : #eeeeee;
-$background-light           : mix(#fff, $background, 20%);
+$background                 : #eaf4fc;
+$background-light           : mix(#fff, $background, 60%);
 $background-lighter         : mix(#fff, $background, 90%);
-$text                       : #222831;
-$link                       : #393e46;
-$link-dark                  : mix(#000, $link, 25%);
-$link-light                 : mix(#fff, $link, 25%);
-$footer                     : $primary-color;
+$text                       : #1a2a3a;
+$link                       : mix($primary-color, $text, 70%);
+$link-dark                  : mix(#000, $link, 20%);
+$link-light                 : mix(#fff, $link, 20%);
+$footer                     : mix(#000, $background, 15%);
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
-$info-color                 : #2f7f93;
-$notice-color               : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #f89406;
+$danger-color               : #cc3333;
+$info-color                 : #1a6faf;
+$notice-color               : #5a7a99;
+$success-color              : #2e8b57;
+$warning-color              : #e07b00;
 
 /* Other basic settings for the template */
 $border-radius              : 4px;
-$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$box-shadow                 : 0 1px 3px rgba(26, 111, 175, 0.15);
 $global-transition          : all 0.2s ease-in-out;
 $masthead-height            : 70px;
 $navicon-width              : 28px;
@@ -34,14 +35,15 @@ $navicon-height             : 4px;
 $sidebar-link-max-width     : 250px;
 $sidebar-screen-min-width   : 1024px;
 
-/* Light theme for the site */
-:root {
+/* Light blue theme variables */
+html[data-theme="light"],
+html:not([data-theme="dark"]) {
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #{$background};
     --global-footer-bg-color            : #{$footer};
     --global-border-color               : #{$light-primary-color};
-    --global-dark-border-color          : #{$background-light};
-    --global-code-background-color      : #fafafa;
+    --global-dark-border-color          : #{mix(#000, $background, 15%)};
+    --global-code-background-color      : #{mix(#fff, $background, 60%)};
     --global-code-text-color            : #{$darker-primary-color};
     --global-fig-caption-color          : #{$light-primary-color};
     --global-link-color                 : #{$link};
@@ -50,6 +52,6 @@ $sidebar-screen-min-width   : 1024px;
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$primary-color};
     --global-text-color                 : #{$text};
-    --global-text-color-light           : #{$light-primary-color};
-    --global-thead-color                : #{$background-lighter};
+    --global-text-color-light           : #{mix(#000, $text, 30%)};
+    --global-thead-color                : #{mix(#000, $background, 10%)};
 }
