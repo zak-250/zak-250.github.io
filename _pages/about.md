@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a final-year undergraduate student in Computer Science – Information Systems at HIS University, Algiers, Algeria. My research sits at the intersection of deep learning, computer vision, and efficient AI deployment.
+BSc in Computer Science – Information Systems at HIS University, Algiers, Algeria. My research sits at the intersection of deep learning, computer vision, and on edge efficient AI deployment.
 
 My bachelor's thesis investigates the automatic vectorization of raster images into SVG format using Vision Transformer (ViT) architectures, with a focus on how self-attention mechanisms can guide semantically coherent decomposition of complex visual content into compact, editable vector primitives.
 
-This work raised a question I intend to pursue at graduate level: how can architectures of this power be made deployable beyond well-resourced research environments — on edge devices, embedded systems, and low-power hardware that real-world applications actually run on?
+This work raised a question I intend to pursue at graduate level: how can architectures of this power be made deployable beyond well-resourced research environments, on edge devices, embedded systems, and low-power hardware that real-world applications actually run on?
 
 ## Research interests
 
@@ -29,7 +29,5 @@ Image vectorization — converting raster images into scalable vector graphics (
 ## Background
 
 - **Research:** Bachelor's thesis on ViT-based image vectorization with differentiable rendering
-- **Leadership:** Head of Academics, Student Council — introduced a formal student-administration feedback system
-- **Mentorship:** FGC Algeria robotics and coding team mentor; study sessions for junior students
-- **Recognition:** Merit-based partial scholarship, 3rd and final year
-- **Presented:** Lead presenter at the HIS Campus+ platform launch event; host of the university entrepreneurship panel
+- **Leadership:** Head of Academics, Student Council
+- **Mentorship:** FGC Algeria robotics and coding team mentor
