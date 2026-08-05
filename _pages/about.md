@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-BSc in Computer Science – Information Systems at HIS University, Algiers, Algeria. My research sits at the intersection of deep learning, computer vision, and on edge efficient AI deployment.
+BSc in Computer Science – Computer systems at HIS University, Algiers, Algeria. My research sits at the intersection of deep learning, computer vision, and on edge efficient AI deployment.
 
 My bachelor's thesis investigates the automatic vectorization of raster images into SVG format using Vision Transformer (ViT) architectures, with a focus on how self-attention mechanisms can guide semantically coherent decomposition of complex visual content into compact, editable vector primitives.
 
